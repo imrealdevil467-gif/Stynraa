@@ -1,0 +1,324 @@
+
+.main1{
+    border: 1px solid black;
+    width: 96%;
+    height: 20px;
+    background-color: black;
+    padding:10px;
+    margin: 0px;
+}
+
+
+.a{
+   float: left;
+   height: 20px;
+   width: 200px;
+   margin: 0px;
+   padding: 0px;
+   color: white;
+   background-color: black;
+}
+
+
+.b{
+    float: left;
+   height: 20px;
+   width: 272px;
+   margin-left:25%;
+   margin-top: 0%;
+   padding: 0px;
+   color: white;
+   background-color: black;
+}
+
+
+.c{
+    float: left;
+    height: 20px;
+    width: 145px;
+    margin-left: 20%;
+    padding: 0px;
+    color: white;
+}
+
+.main2{
+    width: 96%;
+    height: 30px;
+    border: 0px solid ;
+    padding: 20px;
+    margin: 0px;
+}
+
+.d{
+    float: left;
+    padding: 0px;
+    height: 20px;
+    width: auto;
+    font-size: 20px;
+    color: black;
+    margin: 0px;
+}
+
+.e{
+    float: left;
+    margin: 0px;
+    height: auto;
+    width: auto;
+    font-size: 30px;
+    padding-left: 20%;
+}
+
+.f{
+    float: left;
+    margin: 0px;
+    color: black;
+    height: 20px;
+    width: 22%;
+    font-size: 20px;
+    padding-left: 15%;
+}
+.bodyc{
+    height: 1000px;
+    width: 96%;
+    
+}
+.img{
+    height: 700px;
+    width: 100%;
+}
+
+
+
+.shop1{
+    float: left;
+    height:400px;
+    width: 300px;
+     margin-left: 50px;
+    border: 1px solid black;
+}
+
+.shop2{
+    float: left;
+    height: 400px;
+    width: 300px;
+     margin-left: 50px;
+    border: 1px solid black;
+}
+
+.shop3{
+    float: left;
+    margin-left: 50px;
+    height: 400px;
+    width: 300px;
+    border: 1px solid black;
+}
+.img1{
+     
+    height: 300px;
+    width: 300px;
+}
+
+.q{
+    color: white;
+    background-color: black;
+}
+
+.part1{margin-top: 30px;
+    margin-left: 40px;
+    float: left;
+    height: 850px;
+    width: 500px;
+    border: 1px solid black;
+    background-color: black;
+    color:goldenrod;
+    font-size: 30px;
+    box-shadow: -22px 12px 15px 29px rgba(91, 84, 73, 0.911);
+}
+.part2 {margin-top: 30px;
+    float: left;
+    height: 850px;
+    width: 500px;
+    border: 1px solid black;
+    background-color: black;
+    color: goldenrod;
+    font-size: 30px;
+    box-shadow: 30px 12px 15px 29px rgba(91, 84, 73, 0.911);
+    margin-left: 20px;
+}
+.w{
+    height: 700px;
+    width: 500px;
+}
+
+
+
+
+.bigdiv{margin-top: 1400px;
+    height: 770px;
+    width: 96%;
+    border: 0px solid black;
+    background-color: rgb(249, 192, 117);
+}
+.jj{
+    height: 650px;width: 96%;
+}
+.pb{ margin-top:0px ;
+    float: left;
+    height: 400px;
+    width: 500px;
+    border: 0px solid black;
+}
+.bp{padding-left: 10px;
+    margin-top:0px ;
+    float: left;
+    height: 400px;
+    width: 400px;
+    border: 0px solid black;
+}
+.op{
+    padding-top: 1px;
+    padding-bottom: 0.5cm;
+    text-align: center;
+    height: 40px;
+    width: 96%;
+    background-color: black;
+    color: white;
+}
+
+.l{
+    background-color: black;
+    color: white;
+    width: 200px;height: 30px;
+}
+
+.ship{ margin-top: 400px;
+     border: 1px solid rgb(129, 124, 124);
+    height: 150px;
+    width: 96%;
+    background-color: rgb(100, 98, 98);
+}
+.a1,.a2,.a3{
+    text-align: center;
+    margin-left: 70px;
+    float: left;
+    height: 60px;
+    width: 300px;
+    border: 1px solid black;
+    margin-top: 40px;
+    background-color: rgb(201, 200, 200);
+}
+.nn{margin-top: 0px;
+    height: 500px;
+    width: 96%;
+    color: white;
+    background-color: black;
+    
+}
+.zzz{
+    color: white;
+    font-size: 290px;
+}
+.gh{
+    
+    height: 30%;
+    width: 45%;
+    border: 0px solid rgb(230, 215, 215);
+    column-count: 3;
+    
+}
+.ooo{
+    font-size: 100px;
+    color: white;
+    text-align: center;
+}
+
+
+
+.ourstory{
+    font-size: 100px;
+    color: rgb(6, 61, 61);
+}
+.overall{
+    height: 1550px;
+    width: 1000px;
+}
+.osimg1{
+    float: left;
+    border: 1px solid black;
+    height: 500px;
+    margin-left: 30px;
+    width: 45%;
+    background-image:url(men.jpg);
+     background-repeat: no-repeat;
+            background-size: cover;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 100px;
+}
+
+.osimg2{
+    float: left;
+    border: 1px solid black;
+    height: 500px;
+    margin-left: 30px;
+    width: 45%;
+    background-image:url(womm.jpg);
+     background-repeat: no-repeat;
+            background-size: cover;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 100px;
+}
+.osimg3{
+    float: left;
+    border: 1px solid black;
+    height: 500px;
+    margin-left: 30px;
+    width: 45%;
+    background-image:url(beauty.jpg);
+     background-repeat: no-repeat;
+            background-size: cover;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 100px;
+}
+.osimg4{
+    float: left;
+    border: 1px solid black;
+    height: 500px;
+    margin-left: 30px;
+    width: 45%;
+    background-image:url(kids.jpg);
+     background-repeat: no-repeat;
+            background-size: cover;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 100px;
+}
+.osimg5{
+    float: left;
+    border: 1px solid black;
+    height: 500px;
+    margin-left: 30px;
+    width: 45%;
+    background-image:url(baby.jpg);
+     background-repeat: no-repeat;
+            background-size: cover;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 100px;
+}
+.osimg6{
+    float: left;
+    border: 1px solid black;
+    height: 500px;
+    margin-left: 30px;
+    width: 45%;
+    background-image:url(access.jpg);
+     background-repeat: no-repeat;
+            background-size: cover;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 100px;
+}
+
